@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daniel Bolívar — Unity &amp; Simulation Developer</title>
+<meta name="description" content="Portfolio of Daniel Esteban Bolívar — Unity &amp; C# developer with a systems/DevOps background.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grid-backdrop" aria-hidden="true"></div>
+
+<!-- ===== TOOLBAR ===== -->
+<header class="toolbar">
+  <div class="toolbar-inner">
+    <div class="toolbar-status">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span class="mono status-text">SYSTEM<span class="status-online">.ONLINE</span></span>
+    </div>
+    <nav class="toolbar-nav" aria-label="Primary">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-ghost btn-small" href="#contact">Resume<span class="mono">.pdf</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div class="console" id="bootConsole" role="status" aria-live="polite">
+        <p class="console-line" data-text="initializing environment&hellip;"></p>
+        <p class="console-line" data-text="loading profile: daniel_bolivar.dev"></p>
+        <p class="console-line" data-text="importing modules &rarr; unity, c#, aws, azure, docker, kubernetes"></p>
+        <p class="console-line" data-text="dependency resolved &rarr; 8+ yrs infrastructure experience"></p>
+        <p class="console-line console-line-final" data-text="scene loaded. ready to build."></p>
+      </div>
+
+      <h1 class="hero-title reveal">
+        Daniel Esteban Bolívar
+      </h1>
+      <p class="hero-subtitle reveal">
+        Unity &amp; Simulation Developer <span class="hero-divider">/</span> Systems &amp; DevOps Engineer
+      </p>
+      <p class="hero-desc reveal">
+        I build interactive worlds in Unity and the infrastructure that keeps real production systems running. Currently training in gameplay &amp; simulation development, backed by 8+ years administering cloud and on-prem environments for international teams — including a Canadian AAA studio.
+      </p>
+
+      <ul class="chip-row reveal" aria-label="Core stack">
+        <li class="chip"><span class="chip-dot chip-dot-teal"></span>C#</li>
+        <li class="chip"><span class="chip-dot chip-dot-teal"></span>Unity</li>
+        <li class="chip"><span class="chip-dot chip-dot-coral"></span>AWS / Azure</li>
+        <li class="chip"><span class="chip-dot chip-dot-coral"></span>Kubernetes</li>
+        <li class="chip"><span class="chip-dot chip-dot-coral"></span>CI/CD</li>
+      </ul>
+
+      <div class="hero-actions reveal">
+        <a href="#projects" class="btn btn-primary">View projects</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section about" id="about">
+    <div class="panel-frame">
+      <div class="panel-label mono">01 &mdash; inspector / about.cs</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">About</h2>
+          <p>
+            I'm a Bilingual (English B2) Simulation &amp; Video Game Developer in training, currently completing a
+            Unity &amp; C# Developer Bootcamp with Generation Colombia, and an Artificial Intelligence &amp; Data
+            Science Engineering student. Before that — and alongside it — I spent 8+ years keeping hybrid,
+            multi-cloud infrastructure running for production teams, including DevOps support for a Canadian AAA
+            video game studio.
+          </p>
+          <p>
+            That combination is the point: I don't just script gameplay, I understand the pipelines, builds, and
+            systems a game ships through. Based in Bogotá, Colombia.
+          </p>
+        </div>
+        <dl class="fact-list mono">
+          <div class="fact-row"><dt>location</dt><dd>Soacha &ndash; Bogotá, CO</dd></div>
+          <div class="fact-row"><dt>focus</dt><dd>Gameplay &amp; Simulation</dd></div>
+          <div class="fact-row"><dt>background</dt><dd>Cloud &amp; DevOps (8+ yrs)</dd></div>
+          <div class="fact-row"><dt>languages</dt><dd>Spanish (native), English (B2)</dd></div>
+          <div class="fact-row"><dt>status</dt><dd class="fact-highlight">open to opportunities</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section" id="projects">
+    <div class="section-head">
+      <div class="panel-label mono">02 &mdash; build artifacts / projects</div>
+      <h2 class="section-title">Projects</h2>
+      <p class="section-intro">A mix of gameplay prototypes and the infrastructure work that runs alongside them.</p>
+    </div>
+
+    <div class="project-grid">
+
+      <!-- PLACEHOLDER: swap for your first Unity bootcamp project -->
+      <article class="card">
+        <div class="card-top">
+          <span class="status-chip status-progress">in development</span>
+          <span class="mono card-index">proj_01</span>
+        </div>
+        <h3 class="card-title">[Your Game Title Here]</h3>
+        <p class="card-desc">
+          Replace this with your first Unity bootcamp project — a short description of the mechanic, genre, and
+          what you built (player controller, combat loop, level system, etc).
+        </p>
+        <ul class="tag-row">
+          <li class="tag">Unity</li>
+          <li class="tag">C#</li>
+          <li class="tag">2D/3D</li>
+        </ul>
+        <div class="card-links">
+          <a href="#" class="card-link">Play / Demo &rarr;</a>
+          <a href="#" class="card-link">Source &rarr;</a>
+        </div>
+      </article>
+
+      <!-- PLACEHOLDER: second project slot -->
+      <article class="card">
+        <div class="card-top">
+          <span class="status-chip status-prototype">prototype</span>
+          <span class="mono card-index">proj_02</span>
+        </div>
+        <h3 class="card-title">[Second Project Title]</h3>
+        <p class="card-desc">
+          A second slot for a systems-focused prototype — AI behavior, procedural generation, or a mechanic you're
+          proud of. Keep the description specific and concrete.
+        </p>
+        <ul class="tag-row">
+          <li class="tag">Unity</li>
+          <li class="tag">Gameplay Systems</li>
+        </ul>
+        <div class="card-links">
+          <a href="#" class="card-link">Play / Demo &rarr;</a>
+          <a href="#" class="card-link">Source &rarr;</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="status-chip status-shipped">shipped</span>
+          <span class="mono card-index">proj_03</span>
+        </div>
+        <h3 class="card-title">DevOps Lab — CI/CD &amp; Infrastructure as Code</h3>
+        <p class="card-desc">
+          Designed and deployed a scalable multi-cloud architecture with Terraform, provisioning an AKS Kubernetes
+          cluster, Azure Container Registry, and CosmosDB — over 15 cloud resources, 100% defined as code. Built a
+          4-stage GitHub Actions pipeline (build, test, scan, deploy) that cut release time from ~30 minutes to
+          under 5.
+        </p>
+        <ul class="tag-row">
+          <li class="tag">Terraform</li>
+          <li class="tag">Kubernetes</li>
+          <li class="tag">GitHub Actions</li>
+          <li class="tag">Azure</li>
+        </ul>
+        <div class="card-links">
+          <a href="#" class="card-link">Repository &rarr;</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="status-chip status-shipped">live</span>
+          <span class="mono card-index">proj_04</span>
+        </div>
+        <h3 class="card-title">This Portfolio</h3>
+        <p class="card-desc">
+          Hand-built with plain HTML, CSS and JavaScript — no framework — and deployed on GitHub Pages. The boot
+          console up top is a small nod to both worlds: a scene load and a system log at once.
+        </p>
+        <ul class="tag-row">
+          <li class="tag">HTML/CSS/JS</li>
+          <li class="tag">GitHub Pages</li>
+        </ul>
+        <div class="card-links">
+          <a href="#" class="card-link">Repository &rarr;</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section class="section" id="experience">
+    <div class="section-head">
+      <div class="panel-label mono">03 &mdash; log / experience</div>
+      <h2 class="section-title">Experience</h2>
+      <p class="section-intro">Career history, read like a commit log.</p>
+    </div>
+
+    <ol class="commit-log">
+      <li class="commit">
+        <span class="commit-dot commit-dot-active" aria-hidden="true"></span>
+        <div class="commit-body">
+          <div class="commit-meta mono">
+            <span class="commit-hash">bootcamp</span>
+            <span class="commit-date">May 2026 &ndash; Aug 2026 &middot; in progress</span>
+          </div>
+          <h3 class="commit-title">Unity &amp; C# Developer Bootcamp — Generation Colombia</h3>
+          <p class="commit-desc">Full-time gameplay &amp; simulation development training.</p>
+        </div>
+      </li>
+      <li class="commit">
+        <span class="commit-dot" aria-hidden="true"></span>
+        <div class="commit-body">
+          <div class="commit-meta mono">
+            <span class="commit-hash">softtek</span>
+            <span class="commit-date">Oct 2023 &ndash; Present</span>
+          </div>
+          <h3 class="commit-title">System Administrator / DevOps Support — Softtek Renovation</h3>
+          <p class="commit-desc">
+            Hybrid multi-cloud infrastructure (AWS, Azure, VMware) for a major cinema chain — 100 production
+            servers. DevOps support for a Canadian AAA video game studio.
+          </p>
+        </div>
+      </li>
+      <li class="commit">
+        <span class="commit-dot" aria-hidden="true"></span>
+        <div class="commit-body">
+          <div class="commit-meta mono">
+            <span class="commit-hash">primeworks</span>
+            <span class="commit-date">Nov 2022 &ndash; Sep 2023</span>
+          </div>
+          <h3 class="commit-title">Technical Support Engineer (DevOps) — Primeworks Contractor</h3>
+          <p class="commit-desc">
+            Kubernetes YAML &amp; CI/CD pipelines with Git and Azure DevOps. Google Cloud Monitoring dashboards
+            across 50 Kubernetes resources.
+          </p>
+        </div>
+      </li>
+      <li class="commit">
+        <span class="commit-dot" aria-hidden="true"></span>
+        <div class="commit-body">
+          <div class="commit-meta mono">
+            <span class="commit-hash">sutherland</span>
+            <span class="commit-date">Jan 2023 &ndash; Sep 2023</span>
+          </div>
+          <h3 class="commit-title">Sr IT Help Desk / GTI Specialist — Sutherland</h3>
+          <p class="commit-desc">Specialized technical &amp; infrastructure support with engineering teams in the US and India.</p>
+        </div>
+      </li>
+      <li class="commit">
+        <span class="commit-dot" aria-hidden="true"></span>
+        <div class="commit-body">
+          <div class="commit-meta mono">
+            <span class="commit-hash">teleperformance</span>
+            <span class="commit-date">Oct 2016 &ndash; Jan 2023</span>
+          </div>
+          <h3 class="commit-title">Senior IT Analyst / Help Desk Analyst — Teleperformance</h3>
+          <p class="commit-desc">Tier 1/2 support, IT asset lifecycle management, SLA compliance.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section" id="skills">
+    <div class="section-head">
+      <div class="panel-label mono">04 &mdash; components / skills</div>
+      <h2 class="section-title">Skills</h2>
+    </div>
+
+    <div class="component-grid">
+      <div class="component">
+        <h3 class="component-title"><span class="component-icon">&#9656;</span> Game Development</h3>
+        <ul class="component-list">
+          <li>Unity Engine</li>
+          <li>C#</li>
+          <li>Gameplay Programming</li>
+          <li>2D / 3D Fundamentals</li>
+        </ul>
+      </div>
+      <div class="component">
+        <h3 class="component-title"><span class="component-icon">&#9656;</span> Cloud &amp; DevOps</h3>
+        <ul class="component-list">
+          <li>AWS &amp; Azure</li>
+          <li>Kubernetes &amp; Docker</li>
+          <li>Terraform (IaC)</li>
+          <li>CI/CD &amp; GitHub Actions</li>
+        </ul>
+      </div>
+      <div class="component">
+        <h3 class="component-title"><span class="component-icon">&#9656;</span> Systems &amp; Tools</h3>
+        <ul class="component-list">
+          <li>Linux &amp; Windows Server</li>
+          <li>Python</li>
+          <li>Git &amp; Agile/Scrum</li>
+          <li>Grafana &amp; CheckMK</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section contact" id="contact">
+    <div class="terminal">
+      <div class="terminal-bar">
+        <span class="status-dot status-dot-small" aria-hidden="true"></span>
+        <span class="mono terminal-title">contact.sh</span>
+      </div>
+      <div class="terminal-body mono">
+        <p><span class="prompt">$</span> contact --email <a href="mailto:danielestebanbolivar@gmail.com">danielestebanbolivar@gmail.com</a></p>
+        <p><span class="prompt">$</span> contact --phone <a href="tel:+573137319343">+57 313 731 9343</a></p>
+        <p><span class="prompt">$</span> contact --linkedin <a href="#" target="_blank" rel="noopener">linkedin.com/in/danielbolivar</a></p>
+        <p><span class="prompt">$</span> contact --github <a href="#" target="_blank" rel="noopener">github.com/danielbolivar</a></p>
+        <p class="terminal-status"><span class="prompt">&gt;</span> status: <span class="status-online">ready to collaborate</span><span class="cursor" aria-hidden="true"></span></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p class="mono">Daniel Esteban Bolívar &middot; Soacha, Colombia &middot; built with HTML / CSS / JS</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
