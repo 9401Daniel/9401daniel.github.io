@@ -182,7 +182,7 @@
       <article class="card card-featured">
         <div class="card-media">
           <!-- TODO: replace with your Deep Diving cover image from itch.io -->
-          <img src="assets/deep-diving-cover.jpg" alt="Deep Diving cover art" loading="lazy"
+          <img src="assets/deep-diving-cover.png" alt="Deep Diving cover art" loading="lazy"
                onerror="this.closest('.card-media').classList.add('media-fallback')">
           <span class="media-placeholder-text mono">drop cover image at<br>assets/deep-diving-cover.png</span>
         </div>
@@ -217,28 +217,34 @@
       </article>
 
       <!-- PLACEHOLDER: swap for your current Unity bootcamp project as soon as you have one -->
-      <article class="card">
+      
+      <article class="card card-featured">
+        <div class="card-media">
+          <img src="assets/challenge-futbol-4.jpg" alt="Challenge_4 — Fútbol gameplay" loading="lazy"
+            onerror="this.closest('.card-media').classList.add('media-fallback')">
+          <span class="media-placeholder-text mono">drop cover image at<br>assets/challenge-futbol-4.jpg</span>
+        </div>
         <div class="card-body">
           <div class="card-top">
-            <span class="status-chip status-progress">in development</span>
+            <span class="status-chip status-shipped">shipped &middot; solo challenge</span>
             <span class="mono card-index">proj_03</span>
           </div>
-          <h3 class="card-title">[Bootcamp Project Title]</h3>
+          <h3 class="card-title">Challenge_4 &mdash; F&uacute;tbol</h3>
+          <p class="card-role mono">Solo project &middot; spawn manager &amp; difficulty scaling</p>
           <p class="card-desc">
-            Replace this with your current Unity &amp; C# bootcamp project once it's underway — theme, mechanics,
-            and the specific problem or challenge it's solving.
+            Spawn manager project: every goal scored spawns an extra ball, ramping up the difficulty over time.
           </p>
           <ul class="tag-row">
             <li class="tag">Unity</li>
             <li class="tag">C#</li>
           </ul>
           <div class="card-links">
-            <a href="#" class="card-link">Play / Demo &rarr;</a>
+            <a href="https://daniel-esteban-bolivar-c.itch.io/challenge-futbol-4" class="card-link" target="_blank" rel="noopener">Play on itch.io &rarr;</a>
           </div>
           <details class="updates">
             <summary>Updates</summary>
             <ul class="updates-list mono">
-              <li><span class="update-date">[date]</span> Project started.</li>
+              <li><span class="update-date">[date]</span> Initial challenge submission &mdash; published.</li>
             </ul>
           </details>
         </div>
@@ -283,29 +289,7 @@
 
     </div>
 
-    <!-- Smaller solo coding challenges — real fundamentals practice, listed compactly -->
-    <div class="challenge-block">
-      <h3 class="challenge-heading">Coding challenges</h3>
-      <p class="challenge-intro">Smaller solo exercises — game-mechanic sandboxes built to practice a specific system end to end.</p>
-      <ul class="challenge-list">
-        <li class="challenge-row">
-          <span class="challenge-name">Airplane One</span>
-          <span class="challenge-desc" data-todo="desc">[one line: what mechanic this practices]</span>
-          <a href="https://daniel-esteban-bolivar-c.itch.io" class="card-link challenge-link" target="_blank" rel="noopener">itch.io &rarr;</a>
-        </li>
-        <li class="challenge-row">
-          <span class="challenge-name">Challenge 5</span>
-          <span class="challenge-desc" data-todo="desc">[one line: what mechanic this practices]</span>
-          <a href="https://daniel-esteban-bolivar-c.itch.io" class="card-link challenge-link" target="_blank" rel="noopener">itch.io &rarr;</a>
-        </li>
-        <li class="challenge-row">
-          <img src="assets/challenge-futbol-4.jpg" alt="Challenge_4 — Fútbol gameplay" class="challenge-thumb" loading="lazy">
-          <span class="challenge-name">Challenge_4 — Fútbol</span>
-          <span class="challenge-desc">Spawn manager project: every goal scored spawns an extra ball, ramping up the difficulty over time. Unity, C#.</span>
-          <a href="https://daniel-esteban-bolivar-c.itch.io/challenge-futbol-4" class="card-link challenge-link" target="_blank" rel="noopener">itch.io &rarr;</a>
-        </li>
-      </ul>
-    </div>
+  
   </section>
 
   <!-- ===== CV ===== -->
@@ -343,8 +327,7 @@
     </div>
 
     <div class="cv-download">
-      <a href="CV_Daniel_Bolivar_EN.docx" class="btn btn-primary" target="_blank">Download CV (EN) <span class="mono">.docx</span></a>
-      <a href="#" class="btn btn-ghost" data-todo="cv-es">Descargar CV (ES) <span class="mono">.pdf</span></a>
+      <a href="CV_Daniel_Bolivar_EN.pdf" class="btn btn-primary" target="_blank">Download CV (EN) <span class="mono">.pdf</span></a>
     </div>
   </section>
 
